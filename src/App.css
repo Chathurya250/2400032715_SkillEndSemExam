@@ -1,0 +1,43 @@
+/* Full page background */
+body {
+  background-color: #e3f2fd; /* Light blue */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Container styling */
+.container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* Buttons */
+.book-btn,
+.inc-btn {
+  background-color: #1976d2;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s ease-in-out;
+}
+
+.book-btn:hover,
+.inc-btn:hover {
+  background-color: #0d47a1;
+}
+
+/* Text */
+h1 {
+  color: #0d47a1;
+}
+
+p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a237e;
+}
